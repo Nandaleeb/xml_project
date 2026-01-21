@@ -1,0 +1,38 @@
+<!ELEMENT portfolio (#PCDATA|navbar|images|content|footer)*>
+<!ELEMENT navbar (#PCDATA|item)*>
+<!ELEMENT item (#PCDATA)>
+<!ATTLIST item link CDATA #REQUIRED>
+<!ELEMENT images (#PCDATA|img)*>
+<!ELEMENT img EMPTY>
+<!ATTLIST img src CDATA #REQUIRED alt CDATA #IMPLIED>
+<!ELEMENT content (#PCDATA|section)*>
+<!ELEMENT section (#PCDATA|heading|text|skills|project|form|contactinfo)*>
+<!ATTLIST section id CDATA #REQUIRED>
+<!ELEMENT heading (#PCDATA)>
+<!ELEMENT text (#PCDATA)>
+<!ELEMENT skills (#PCDATA|skill)*>
+<!ELEMENT skill (#PCDATA)>
+<!ELEMENT project (#PCDATA|title|description|image)*>
+<!ELEMENT title (#PCDATA)>
+<!ELEMENT description (#PCDATA)>
+<!ELEMENT image EMPTY>
+<!ATTLIST image src CDATA #REQUIRED alt CDATA #IMPLIED>
+<!ELEMENT contactinfo (#PCDATA|email|phone|social)*>
+<!ELEMENT email (#PCDATA)>
+<!ELEMENT phone (#PCDATA)>
+<!ELEMENT social (#PCDATA|link)*>
+<!ELEMENT link (#PCDATA)>
+<!ATTLIST link href CDATA #REQUIRED>
+<!ELEMENT footer (#PCDATA|text|links)*>
+<!ELEMENT links (#PCDATA|link)*>
+
+<!-- Form and field declarations for contact section -->
+<!ELEMENT form (#PCDATA|field)*>
+<!ELEMENT field (#PCDATA|option)*>
+<!ATTLIST field
+	name CDATA #REQUIRED
+	label CDATA #REQUIRED
+	type CDATA #REQUIRED
+>
+<!ELEMENT option (#PCDATA)>
+<!ATTLIST option value CDATA #REQUIRED>

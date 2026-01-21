@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<?xml-stylesheet type="text/xsl" href="portfolio.xsl"?>
+<!DOCTYPE portfolio SYSTEM "portfolio.dtd"> 
+<portfolio>
+    <navbar>
+        <item link="index.html">Home</item>
+        <item link="about.html">About</item>
+        <item link="projects.html">Projects</item>
+        <item link="contact.html">Contact</item>
+    </navbar>
+    <images>
+        <img src="images/profile.jpg" alt="Profile Photo" />
+        <img src="images/img2.jpg" alt="Project 1" />
+        <img src="images/nav.jpg" alt="Navigation" />
+       
+       
+    </images>
+    <content>
+    <!--Home page-->
+        <section id="home">
+            <heading>Welcome to My Portfolio</heading>
+            <text>This is a sample portfolio website using XML and XSLT. Explore my work and background below.</text>
+        </section>
+        <!--About page-->
+        <section id="about">
+            <heading>About Me</heading>
+            <text>I am a web designer and developer with a passion for creating beautiful, functional websites.</text>
+            <skills>
+                <skill>HTML</skill>
+                <skill>CSS</skill>
+                <skill>JavaScript</skill>
+                <skill>XML</skill>
+                <skill>XSLT</skill>
+            </skills>
+        </section>
+        <!--Projects page-->
+        <section id="projects">
+            <heading>Projects</heading>
+            <project>
+                <title>Portfolio Website</title>
+                <description>A personal portfolio website showcasing my skills and projects.</description>
+                <image src="images/profile.jpg" alt="Portfolio Website" />
+            </project>
+            <project>
+                <title>Navigation Design</title>
+                <description>Custom navigation bar for improved user experience.</description>
+                <image src="images/nav.jpg" alt="Navigation Design" />
+            </project>
+            <project>
+                <title>Data Concept Art</title>
+                <description>Visual representation of data concepts for web projects.</description>
+                <image src="images/data-concept.jpg" alt="Data Concept Art" />
+            </project>
+        </section>
+        <!--Contact page-->
+        <section id="contact">
+            <heading>Contact</heading>
+            <text>Feel free to reach out to me via the following methods:</text>
+            <form>
+                <field name="name" label="Name" type="text" />
+                <field name="email" label="Email" type="email" />
+                <field name="phone" label="Phone Number" type="tel" />
+                <field name="subject" label="Subject" type="select">
+                    <option value="General Inquiry">General Inquiry</option>
+                    <option value="web">Web Developer</option>
+                    <option value="computer">Computer Science</option>
+                    <option value="Other">Other</option>
+                </field>
+                <field name="message" label="Message" type="textarea"/>
+            </form>
+            <contactinfo>
+                <email>your.email@example.com</email>
+                <phone>+1234567890</phone>
+                <social>
+                    <link href="https://linkedin.com/in/yourprofile">LinkedIn</link>
+                    <link href="https://github.com/yourprofile">GitHub</link>
+                </social>
+            </contactinfo>
+            
+        </section>
+        <!-- ...existing sections... -->
+    </content>
+    <footer>
+        <text>&#169; 2025 Noshi Andaleeb. All rights reserved.</text>
+        <links>
+            <link href="email@example.com">Email</link>
+            <link href="https://linkedin.com/in/yourprofile">LinkedIn</link>
+            <link href="https://github.com/yourprofile">GitHub</link>
+        </links>
+    </footer>
+</portfolio>
+
